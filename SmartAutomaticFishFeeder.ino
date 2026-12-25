@@ -7,7 +7,7 @@ Servo servo;
 ESP8266WebServer server(80);
 
 // ===== HOTSPOT =====
-const char* ssid = "Project Beryl & Davinza";
+const char* ssid = "FishFeeder";
 const char* password = "12345678";
 
 // ===== JADWAL =====
